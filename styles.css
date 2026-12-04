@@ -22,7 +22,7 @@ h3 {
 p {
   @apply mbe-4;
 
-  &:last-of-type {
+  &:last {
     @apply mbe-0;
   }
 }
